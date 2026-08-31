@@ -1,0 +1,12 @@
+预先在cmd中
+pip install playwright
+playwright install chromium
+
+自己选择api平台、LLM，并复制api密钥
+在cmd中
+set EXAM_LLM_KEY=sk-xxxxxxxxxxxxxx
+set EXAM_LLM_BASE=https://api.xxxxxxxxx/v1
+set EXAM_LLM_MODEL=xxxxxxxxx
+即接入AI，之后在当前cmd窗口输入
+python auto_exam(Vue)_ai.py --url "https://xxxxxx/login"
+之后按cmd中的提示进行
